@@ -1,2 +1,2 @@
 # Phoenix
-Phoenix rocket code.
+This is the beta Phoenix rocket code.
