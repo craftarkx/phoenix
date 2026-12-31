@@ -1,4 +1,6 @@
+#in progress
 import tkinter as gui
 screen = gui.Tk()
-screen
-#in progress
+screen.state("zoomed") # if this is run on linux, switch to -zoomed
+screen.config(bg="black")
+logo = gui.Label(text="PHOENIX LAUNCH")
